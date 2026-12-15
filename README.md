@@ -48,13 +48,8 @@ AscentLabs_Tasks/
 │
 ├── requirements.txt
 ├── .gitignore
-├── PORTFOLIO_REVIEW.md
 └── README.md
 ```
-
-## Portfolio review
-
-See [PORTFOLIO_REVIEW.md](PORTFOLIO_REVIEW.md) for the project-by-project assessment, remaining limitations, and validation details.
 
 ## Setup
 
