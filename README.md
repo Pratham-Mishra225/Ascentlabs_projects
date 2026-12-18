@@ -8,6 +8,8 @@ The work covers exploratory data analysis, classification, regression, text clas
 
 Open [docs/index.html](docs/index.html) for the complete interactive portfolio documentation covering all six projects, verified metrics, repository structure, and Windows PowerShell setup instructions.
 
+![alt text](image.png)
+![alt text](image-1.png)
 ## Project list
 
 | # | Project | Main skill | Dataset size | Main result |

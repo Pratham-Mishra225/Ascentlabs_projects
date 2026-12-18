@@ -120,6 +120,9 @@ python -m pytest -q
 
 The tests use a fake Gemini client. They check the project logic without sending a live API request or using your API key.
 
+## ScreenShots
+![alt text](image.png)
+
 ## Technology
 
 - Python
