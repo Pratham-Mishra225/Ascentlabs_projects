@@ -67,9 +67,6 @@ AscentLabs_Tasks/
 └── README.md
 ```
 
-## Portfolio review
-
-See [PORTFOLIO_REVIEW.md](PORTFOLIO_REVIEW.md) for the project-by-project assessment, remaining limitations, and validation details.
 
 ## Setup
 
