@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Science &amp; Machine Learning Portfolio | Ascent Labs</title>
+  <meta name="description" content="Official documentation and portfolio for six data science, machine learning, NLP, and Gemini AI projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+        </span>
+        <span>Ascent Labs Portfolio</span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#projects-overview">Overview</a></li>
+        <li><a href="#project-details">Projects</a></li>
+        <li><a href="#tech-stack">Tech Stack</a></li>
+        <li><a href="#repo-structure">Structure</a></li>
+        <li><a href="#setup-guide">Setup</a></li>
+        <li><a href="#results-learnings">Learnings</a></li>
+        <li><a href="#limitations">Limitations</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://github.com/Pratham-Mishra225/Ascentlabs_Tasks" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            6 Practical Projects · Master Repository Documentation
+          </span>
+          <h1>Data Science &amp; Machine Learning Portfolio</h1>
+          <p class="hero-lead">
+            Six practical projects exploring data analysis, predictive modelling, natural language processing and AI-powered data interaction.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects-overview" class="btn btn-primary">
+              Explore All Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="https://github.com/Pratham-Mishra225/Ascentlabs_Tasks" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+              View Repository on GitHub
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+            </a>
+          </div>
+          <div class="hero-tech-list" aria-label="Core technologies used">
+            <span class="hero-tech-pill">Python 3.10+</span>
+            <span class="hero-tech-pill">Pandas &amp; NumPy</span>
+            <span class="hero-tech-pill">Matplotlib &amp; Seaborn</span>
+            <span class="hero-tech-pill">Scikit-learn</span>
+            <span class="hero-tech-pill">Google Gemini API</span>
+            <span class="hero-tech-pill">Streamlit</span>
+            <span class="hero-tech-pill">JupyterLab</span>
+          </div>
+        </div>
+
+        <aside class="hero-summary-card" aria-label="Portfolio summary">
+          <div class="hero-summary-title">Repository Snapshot</div>
+          <div class="hero-stats-grid">
+            <div class="hero-stat-item">
+              <span class="hero-stat-value">6</span>
+              <span class="hero-stat-label">Projects in repository</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-value">5</span>
+              <span class="hero-stat-label">Jupyter notebooks</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-value">1</span>
+              <span class="hero-stat-label">Streamlit + Gemini app</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-value">5</span>
+              <span class="hero-stat-label">Distinct CSV datasets</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Portfolio Overview -->
+    <section id="projects-overview" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Portfolio Overview</span>
+          <h2 class="section-title">Six Projects at a Glance</h2>
+          <p class="section-subtitle">
+            Each project lives in its own folder with a dataset, documentation, and notebook or application code. Select any card to read its full technical documentation.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1 -->
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-num">Project 01</span>
+              <span class="project-category">Exploratory Data Analysis</span>
+            </div>
+            <h3>IPL Stats Explorer</h3>
+            <p>
+              Explores 19 seasons of IPL match records using data cleaning, summary tables, and charts to study wins, run trends, venues, and toss outcomes.
+            </p>
+            <div class="card-meta">
+              <strong>Dataset:</strong> 1,243 matches · 20 columns (2008–2026)
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Seaborn</span>
+            </div>
+            <a href="#project-01" class="card-link">
+              View documentation
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-num">Project 02</span>
+              <span class="project-category">Multiclass Classification</span>
+            </div>
+            <h3>Flower / Iris Species Classification</h3>
+            <p>
+              Uses four flower measurements to classify Iris flowers into three species, comparing models with 5-fold cross-validation inside scikit-learn pipelines.
+            </p>
+            <div class="card-meta">
+              <strong>Dataset:</strong> 150 rows (149 after duplicate removal) · 5 columns
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Seaborn</span>
+            </div>
+            <a href="#project-02" class="card-link">
+              View documentation
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-num">Project 03</span>
+              <span class="project-category">Regression</span>
+            </div>
+            <h3>Used Car Price Prediction</h3>
+            <p>
+              Predicts listed used car prices in rupees from brand, model, year, kilometres driven, engine size, and mileage using preprocessing pipelines and Random Forest.
+            </p>
+            <div class="card-meta">
+              <strong>Dataset:</strong> 2,400 car records · 13 columns
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Seaborn</span>
+            </div>
+            <a href="#project-03" class="card-link">
+              View documentation
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-num">Project 04</span>
+              <span class="project-category">NLP · Text Classification</span>
+            </div>
+            <h3>Spam &amp; Scam Message Detection</h3>
+            <p>
+              Classifies text messages as <code>safe</code> or <code>scam</code> using TF-IDF word/bigram features and compares Naive Bayes, Logistic Regression, and Linear SVC.
+            </p>
+            <div class="card-meta">
+              <strong>Dataset:</strong> 6,065 messages (82.77% safe, 17.23% scam) · 3 columns
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">TF-IDF</span>
+              <span class="tag">Linear SVC</span>
+            </div>
+            <a href="#project-04" class="card-link">
+              View documentation
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-num">Project 05</span>
+              <span class="project-category">Binary Classification</span>
+            </div>
+            <h3>Student Placement Prediction</h3>
+            <p>
+              Studies academic and work-related student profiles to predict placement outcomes, comparing linear and tree-based classifiers using ROC-AUC and Brier score.
+            </p>
+            <div class="card-meta">
+              <strong>Dataset:</strong> 1,500 student records · 9 columns
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Matplotlib</span>
+            </div>
+            <a href="#project-05" class="card-link">
+              View documentation
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="project-card">
+            <div class="card-top">
+              <span class="project-num">Project 06</span>
+              <span class="project-category">Generative AI · Streamlit App</span>
+            </div>
+            <h3>IPL Insights Chatbot</h3>
+            <p>
+              A Streamlit chat app that uploads the IPL match CSV to the Gemini Files API so users can ask natural-language questions about matches, teams, and players.
+            </p>
+            <div class="card-meta">
+              <strong>Dataset:</strong> 1,243 match records · 20 columns
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Google Gemini API</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">python-dotenv</span>
+            </div>
+            <a href="#project-06" class="card-link">
+              View documentation
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Individual Project Documentation -->
+    <section id="project-details" class="section section-alt">
+      <div class="container">
+        <div class="docs-controls">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="section-kicker">Technical Documentation</span>
+            <h2 class="section-title">Detailed Project Breakdown</h2>
+            <p class="section-subtitle">
+              Consistent documentation for all six projects, based directly on the repository notebooks, scripts, datasets, and README files.
+            </p>
+          </div>
+          <div class="docs-control-buttons">
+            <button id="expand-all-btn" type="button" class="btn btn-outline btn-sm">Expand All</button>
+            <button id="collapse-all-btn" type="button" class="btn btn-outline btn-sm">Collapse All</button>
+          </div>
+        </div>
+
+        <!-- PROJECT 01 -->
+        <article id="project-01" class="project-detail-card is-open">
+          <button type="button" class="project-detail-header" aria-expanded="true">
+            <div>
+              <div class="project-detail-title-group">
+                <span class="project-num">Project 01</span>
+                <h3>IPL Stats Explorer</h3>
+              </div>
+              <div class="project-detail-subtitle">Task01_IPL_stats_explorer · Exploratory Data Analysis</div>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+
+          <div class="project-detail-body">
+            <div class="detail-grid">
+              <div class="detail-block">
+                <h4>1. Project Overview</h4>
+                <p>
+                  This project explores Indian Premier League (IPL) match records in Python. It combines data cleaning, summary tables, and charts to examine team win totals, scoring trends, venues, season winners, Player of the Match awards, and toss outcomes.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>2. Problem Statement</h4>
+                <p>
+                  Raw match tables are difficult to interpret row by row. Without cleaning data types, checking missing results, and grouping records by season, team, and venue, it is hard to see how match scoring and team performance look across seasons.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>3. Objective</h4>
+                <p>
+                  Load and validate the IPL match CSV, clean date and numeric fields, inspect missing values and unusual scores, and answer six descriptive cricket questions with clear tables and charts.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>4. Dataset Description</h4>
+                <p>
+                  File: <code>Task01_IPL_stats_explorer/data/ipl_matches.csv</code> (<strong>1,243 rows</strong>, <strong>20 columns</strong>, dates from 18 April 2008 to 31 May 2026).
+                </p>
+                <p>
+                  Columns include <code>match_id</code>, <code>season</code>, <code>date</code>, <code>stage</code>, <code>city</code>, <code>venue</code>, <code>team1</code>, <code>team2</code>, <code>toss_winner</code>, <code>toss_decision</code>, <code>first_innings_runs</code>, <code>first_innings_wickets</code>, <code>second_innings_runs</code>, <code>second_innings_wickets</code>, <code>winner</code>, <code>result</code>, <code>win_by_runs</code>, <code>win_by_wickets</code>, <code>dls</code>, and <code>player_of_match</code>. Missing values exist in <code>second_innings_runs</code> (6), <code>second_innings_wickets</code> (6), <code>winner</code> (9), <code>win_by_runs</code> (685), <code>win_by_wickets</code> (583), and <code>player_of_match</code> (9).
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>5. Data Preprocessing</h4>
+                <ul>
+                  <li>Checked dataset dimensions, data types, and unique <code>match_id</code> values (all 1,243 IDs are unique).</li>
+                  <li>Converted <code>date</code> and selected score/margin columns to suitable types.</li>
+                  <li>Kept unknown match results as missing rather than guessing values.</li>
+                  <li>Applied the IQR method to inspect unusual innings scores and kept them because extreme scores can still be valid matches.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>6. Exploratory Data Analysis</h4>
+                <ul>
+                  <li>Compared overall match wins by team.</li>
+                  <li>Tracked average first-innings scores across seasons.</li>
+                  <li>Evaluated venues that hosted at least 10 matches.</li>
+                  <li>Compared each season's most-winning team with the season's final winner.</li>
+                  <li>Counted Player of the Match awards and checked how often the toss winner won the match.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>7. Algorithms &amp; Techniques</h4>
+                <p>
+                  No predictive machine learning model is used. The notebook uses descriptive statistics, IQR outlier checks, Pandas groupby aggregations, and Matplotlib/Seaborn visualisations.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>8. Model Evaluation &amp; Results</h4>
+                <p>
+                  Not applicable — this is a descriptive exploratory analysis project rather than a predictive modelling task.
+                </p>
+              </div>
+              <div class="detail-block detail-block-full">
+                <h4>9. Key Findings (From the Supplied File)</h4>
+                <ul>
+                  <li><strong>Most wins:</strong> Mumbai Indians have the most recorded wins in this file with <strong>157</strong> (note: team names are standardised under later names).</li>
+                  <li><strong>Scoring trend:</strong> Average first-innings score rose from <strong>160.97 runs in 2008</strong> to <strong>193.03 runs in 2026</strong>, though the rise was not steady every year.</li>
+                  <li><strong>Highest-scoring venue (10+ matches):</strong> Dharamsala averaged <strong>191.21 first-innings runs</strong> across 19 matches.</li>
+                  <li><strong>Top team vs. final winner:</strong> In <strong>14 of 19 seasons</strong>, the team with the most match wins also won the final.</li>
+                  <li><strong>Player of the Match:</strong> AB de Villiers has the most awards in this file with <strong>25</strong>.</li>
+                  <li><strong>Toss impact:</strong> The toss winner also won <strong>51.4%</strong> of matches with a recorded winner.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>10. Limitations</h4>
+                <ul>
+                  <li>Original source and collection method are not documented in the repository.</li>
+                  <li>Team and venue names are combined under later names, affecting historical comparisons.</li>
+                  <li>Some matches have no result or missing second-innings values.</li>
+                  <li>Findings are descriptive and do not prove cause and effect.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>11. Technologies Used</h4>
+                <p>Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook.</p>
+                <h4 style="margin-top: 1rem;">13. Repository File Links</h4>
+                <div class="file-links-row">
+                  <a href="../Task01_IPL_stats_explorer/README.md" class="file-link-pill">README.md</a>
+                  <a href="../Task01_IPL_stats_explorer/notebook/ipl_stats_explorer.ipynb" class="file-link-pill">ipl_stats_explorer.ipynb</a>
+                  <a href="../Task01_IPL_stats_explorer/data/ipl_matches.csv" class="file-link-pill">ipl_matches.csv</a>
+                </div>
+              </div>
+              <div class="detail-block detail-block-full">
+                <h4>12. How to Run the Project</h4>
+                <div class="code-block">
+                  <div class="code-block-header">
+                    <span class="code-lang">PowerShell</span>
+                    <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+                  </div>
+                  <pre><code>.\.venv\Scripts\Activate.ps1
+jupyter lab</code></pre>
+                </div>
+                <p style="margin-top: 0.65rem;">
+                  Open <code>Task01_IPL_stats_explorer/notebook/ipl_stats_explorer.ipynb</code> and run all cells from top to bottom.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 02 -->
+        <article id="project-02" class="project-detail-card">
+          <button type="button" class="project-detail-header" aria-expanded="false">
+            <div>
+              <div class="project-detail-title-group">
+                <span class="project-num">Project 02</span>
+                <h3>Flower / Iris Species Classification</h3>
+              </div>
+              <div class="project-detail-subtitle">Task02_flower_species_classifier · Multiclass Classification</div>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+
+          <div class="project-detail-body">
+            <div class="detail-grid">
+              <div class="detail-block">
+                <h4>1. Project Overview</h4>
+                <p>
+                  A supervised multiclass classification project that predicts whether an Iris flower belongs to <code>setosa</code>, <code>versicolor</code>, or <code>virginica</code> using four physical measurements.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>2. Problem Statement</h4>
+                <p>
+                  Distinguishing closely related flower species from sepal and petal measurements requires checking which measurements separate classes cleanly and evaluating models without data leakage.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>3. Objective</h4>
+                <p>
+                  Clean the dataset, explore feature distributions, compare candidate classifiers with stratified 5-fold cross-validation inside scikit-learn pipelines, and evaluate the selected model on a held-out test set.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>4. Dataset Description</h4>
+                <p>
+                  File: <code>Task02_flower_species_classifier/data/iris.csv</code> — a local copy of the Iris dataset distributed with scikit-learn.
+                </p>
+                <p>
+                  Contains <strong>150 rows</strong> and <strong>5 columns</strong>: <code>sepal length (cm)</code>, <code>sepal width (cm)</code>, <code>petal length (cm)</code>, <code>petal width (cm)</code>, and target <code>species</code>. There are 0 missing values and 1 exact duplicate row.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>5. Data Preprocessing</h4>
+                <ul>
+                  <li>Removed the 1 exact duplicate record before splitting, leaving <strong>149 unique rows</strong>.</li>
+                  <li>Split into 80% training data and 20% test data (30 test rows: 10 per species) using stratified sampling.</li>
+                  <li>Placed <code>StandardScaler</code> inside each scikit-learn <code>Pipeline</code> so scaling parameters are learned only from training folds.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>6. Exploratory Data Analysis</h4>
+                <p>
+                  Used summary tables and charts (Matplotlib and Seaborn) to study sepal and petal distributions across the three species and inspect class balance.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>7. Algorithms &amp; Techniques</h4>
+                <ul>
+                  <li>Majority-class baseline (<code>DummyClassifier</code>)</li>
+                  <li><code>LogisticRegression</code> (with <code>StandardScaler</code> in pipeline)</li>
+                  <li><code>KNeighborsClassifier</code> (with <code>StandardScaler</code> in pipeline)</li>
+                  <li>5-fold <code>StratifiedKFold</code> cross-validation scored by macro F1, plus permutation importance for interpretation.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>8. Model Evaluation &amp; Results</h4>
+                <p><strong>Selected model:</strong> Logistic Regression (chosen by mean 5-fold CV macro F1).</p>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr><th>Metric</th><th>Result</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>5-fold CV macro F1</td><td>0.963</td></tr>
+                      <tr><td>Held-out test accuracy</td><td>93.3%</td></tr>
+                      <tr><td>Held-out test macro F1</td><td>0.933</td></tr>
+                      <tr><td>Test observations</td><td>30 (10 per species)</td></tr>
+                      <tr><td>Test mistakes</td><td>2 (both between versicolor &amp; virginica)</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>9. Key Findings</h4>
+                <p>
+                  Logistic Regression achieved 0.963 mean cross-validation macro F1 and 93.3% accuracy (0.933 macro F1) on the 30-row test set. Both errors occurred between <code>versicolor</code> and <code>virginica</code>, which overlap more than <code>setosa</code>.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>10. Limitations</h4>
+                <ul>
+                  <li>Iris is a small, clean teaching dataset.</li>
+                  <li>The test set has only 30 records, so 1 or 2 predictions noticeably change the score.</li>
+                  <li>No separate external dataset was tested; results do not prove field performance.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>11. Technologies Used</h4>
+                <p>Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook.</p>
+                <h4 style="margin-top: 1rem;">13. Repository File Links</h4>
+                <div class="file-links-row">
+                  <a href="../Task02_flower_species_classifier/README.md" class="file-link-pill">README.md</a>
+                  <a href="../Task02_flower_species_classifier/notebook/iris_species_classification.ipynb" class="file-link-pill">iris_species_classification.ipynb</a>
+                  <a href="../Task02_flower_species_classifier/data/iris.csv" class="file-link-pill">iris.csv</a>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>12. How to Run the Project</h4>
+                <div class="code-block">
+                  <div class="code-block-header">
+                    <span class="code-lang">PowerShell</span>
+                    <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+                  </div>
+                  <pre><code>.\.venv\Scripts\Activate.ps1
+jupyter lab</code></pre>
+                </div>
+                <p style="margin-top: 0.65rem;">
+                  Open <code>Task02_flower_species_classifier/notebook/iris_species_classification.ipynb</code> and run all cells.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 03 -->
+        <article id="project-03" class="project-detail-card">
+          <button type="button" class="project-detail-header" aria-expanded="false">
+            <div>
+              <div class="project-detail-title-group">
+                <span class="project-num">Project 03</span>
+                <h3>Used Car Price Prediction</h3>
+              </div>
+              <div class="project-detail-subtitle">Task03_car_price_predictor · Regression</div>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+
+          <div class="project-detail-body">
+            <div class="detail-grid">
+              <div class="detail-block">
+                <h4>1. Project Overview</h4>
+                <p>
+                  A regression project that estimates the listed price of a used car in Indian rupees (<code>price_inr</code>) from vehicle details such as brand, model, year, kilometres driven, fuel type, transmission, engine size, and mileage.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>2. Problem Statement</h4>
+                <p>
+                  Used car prices depend on many interacting numeric and categorical features, and real listings often have missing attributes. A reliable preprocessing pipeline is needed to handle missing data and compare linear vs. non-linear regression models.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>3. Objective</h4>
+                <p>
+                  Explore price patterns, impute missing values and encode categorical features inside a scikit-learn pipeline, compare models with 5-fold cross-validation MAE, and evaluate the winner on a held-out test set.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>4. Dataset Description</h4>
+                <p>
+                  File: <code>Task03_car_price_predictor/data/used_cars.csv</code> (<strong>2,400 rows</strong>, <strong>13 columns</strong>, 0 duplicate rows/IDs).
+                </p>
+                <p>
+                  Columns: <code>car_id</code>, <code>brand</code>, <code>model</code>, <code>year</code>, <code>fuel</code>, <code>transmission</code>, <code>owners</code>, <code>km_driven</code>, <code>engine_cc</code>, <code>horsepower</code>, <code>mileage_kmpl</code>, <code>seats</code>, and target <code>price_inr</code>. Missing values: <code>owners</code> (51), <code>horsepower</code> (126), <code>mileage_kmpl</code> (169).
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>5. Data Preprocessing</h4>
+                <ul>
+                  <li>Dropped <code>car_id</code> because it is only a row identifier.</li>
+                  <li>Split data 80% training / 20% test (480 test records).</li>
+                  <li>Built a <code>ColumnTransformer</code> pipeline: median imputation (<code>SimpleImputer</code>) for numeric columns; most-frequent imputation + <code>OneHotEncoder</code> for text columns.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>6. Exploratory Data Analysis</h4>
+                <p>
+                  Visualised the distribution of <code>price_inr</code> and examined how prices vary across manufacturing years, kilometres driven, and car brands.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>7. Algorithms &amp; Techniques</h4>
+                <ul>
+                  <li>Median baseline (<code>DummyRegressor</code>)</li>
+                  <li><code>LinearRegression</code></li>
+                  <li><code>RandomForestRegressor</code></li>
+                  <li>5-fold <code>KFold</code> cross-validation using Mean Absolute Error (MAE), plus permutation importance for feature analysis.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>8. Model Evaluation &amp; Results</h4>
+                <p><strong>Selected model:</strong> Random Forest (lowest 5-fold CV MAE).</p>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr><th>Stage / Model</th><th>Metric</th><th>Result</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>CV — Median baseline</td><td>Mean CV MAE</td><td>₹418,294</td></tr>
+                      <tr><td>CV — Linear Regression</td><td>Mean CV MAE</td><td>₹191,791</td></tr>
+                      <tr><td>CV — Random Forest</td><td>Mean CV MAE</td><td>₹98,724</td></tr>
+                      <tr><td>Test — Random Forest (480 cars)</td><td>MAE</td><td>₹96,128</td></tr>
+                      <tr><td>Test — Random Forest (480 cars)</td><td>RMSE</td><td>₹193,443</td></tr>
+                      <tr><td>Test — Random Forest (480 cars)</td><td>R²</td><td>0.939</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>9. Key Findings</h4>
+                <p>
+                  Random Forest outperformed Linear Regression (CV MAE ₹98,724 vs. ₹191,791) and achieved ₹96,128 MAE, ₹193,443 RMSE, and 0.939 R² on the held-out test set. On average, predictions differed from listed prices by about ₹96,128 on this split.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>10. Limitations</h4>
+                <ul>
+                  <li>The original source and collection date of the CSV are not provided.</li>
+                  <li>A random split from the same file does not test future market listings.</li>
+                  <li>Important real-world factors—car condition, accident history, service records, city, and seller details—are absent.</li>
+                  <li>Not a professional vehicle valuation tool.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>11. Technologies Used</h4>
+                <p>Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook.</p>
+                <h4 style="margin-top: 1rem;">13. Repository File Links</h4>
+                <div class="file-links-row">
+                  <a href="../Task03_car_price_predictor/README.md" class="file-link-pill">README.md</a>
+                  <a href="../Task03_car_price_predictor/notebook/car_price_prediction.ipynb" class="file-link-pill">car_price_prediction.ipynb</a>
+                  <a href="../Task03_car_price_predictor/data/used_cars.csv" class="file-link-pill">used_cars.csv</a>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>12. How to Run the Project</h4>
+                <div class="code-block">
+                  <div class="code-block-header">
+                    <span class="code-lang">PowerShell</span>
+                    <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+                  </div>
+                  <pre><code>.\.venv\Scripts\Activate.ps1
+jupyter lab</code></pre>
+                </div>
+                <p style="margin-top: 0.65rem;">
+                  Open <code>Task03_car_price_predictor/notebook/car_price_prediction.ipynb</code> and run all cells.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 04 -->
+        <article id="project-04" class="project-detail-card">
+          <button type="button" class="project-detail-header" aria-expanded="false">
+            <div>
+              <div class="project-detail-title-group">
+                <span class="project-num">Project 04</span>
+                <h3>Spam &amp; Scam Message Detection</h3>
+              </div>
+              <div class="project-detail-subtitle">Task04_spam_message_detector · Natural Language Processing</div>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+
+          <div class="project-detail-body">
+            <div class="detail-grid">
+              <div class="detail-block">
+                <h4>1. Project Overview</h4>
+                <p>
+                  A text classification project that predicts whether an SMS/chat message is <code>safe</code> or <code>scam</code> using TF-IDF features and linear classifiers.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>2. Problem Statement</h4>
+                <p>
+                  Because 82.77% of messages in the dataset are safe, a naive model that labels everything as safe achieves 82.77% accuracy while catching zero scams. Models must be evaluated on scam precision, recall, and F1-score.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>3. Objective</h4>
+                <p>
+                  Inspect message quality and class balance, convert text into TF-IDF vectors inside cross-validation pipelines, compare three text classifiers on scam F1-score, and inspect false alarms and missed scams on the test set.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>4. Dataset Description</h4>
+                <p>
+                  File: <code>Task04_spam_message_detector/data/scam_messages.csv</code> (<strong>6,065 rows</strong>, <strong>3 columns</strong>: <code>message_id</code>, <code>text</code>, <code>label</code>).
+                </p>
+                <p>
+                  Class balance: <strong>5,020 safe (82.77%)</strong> and <strong>1,045 scam (17.23%)</strong>. Zero missing values, blank messages, or duplicate texts/IDs. Supplied notes mention it combines a public research collection with Indian-style bank, KYC, UPI, courier, and job messages.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>5. Data Preprocessing</h4>
+                <ul>
+                  <li>Verified no missing values, blank texts, or duplicate message IDs/texts.</li>
+                  <li>Split into 80% training / 20% test (1,213 test messages: 1,004 safe, 209 scam) with stratified sampling.</li>
+                  <li>Placed <code>TfidfVectorizer</code> (single words and two-word phrases) inside each pipeline so vocabulary is fitted only on training data per fold.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>6. Exploratory Data Analysis</h4>
+                <p>
+                  Examined class distribution (82.77% vs. 17.23%) and compared message character/word lengths between <code>safe</code> and <code>scam</code> messages.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>7. Algorithms &amp; Techniques</h4>
+                <ul>
+                  <li>Majority baseline (<code>DummyClassifier</code>)</li>
+                  <li><code>MultinomialNB</code></li>
+                  <li><code>LogisticRegression</code></li>
+                  <li><code>LinearSVC</code></li>
+                  <li>5-fold <code>StratifiedKFold</code> cross-validation selecting by scam F1-score.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>8. Model Evaluation &amp; Results</h4>
+                <p><strong>Selected model:</strong> Linear SVC (with TF-IDF).</p>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr><th>Test Metric (1,213 messages)</th><th>Result</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>Accuracy</td><td>98.85%</td></tr>
+                      <tr><td>Scam precision</td><td>98.03%</td></tr>
+                      <tr><td>Scam recall</td><td>95.22%</td></tr>
+                      <tr><td>Scam F1-score</td><td>96.60%</td></tr>
+                      <tr><td>ROC-AUC</td><td>0.992</td></tr>
+                      <tr><td>Average precision</td><td>0.986</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>9. Key Findings</h4>
+                <p>
+                  On the 1,213-message test set, Linear SVC correctly caught 199 of 209 scam messages, missed 10 scams, correctly cleared 1,000 safe messages, and raised 4 false alarms.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>10. Limitations</h4>
+                <ul>
+                  <li>Full data source, collection dates, and exact labelling rules are undocumented; some promotional messages are labelled as scams.</li>
+                  <li>A random split from one file does not measure performance on future or unseen message sources, and template-like messages can make random splits easier.</li>
+                  <li>Reads text only—cannot verify sender IDs, URLs, or bank systems.</li>
+                  <li><code>LinearSVC</code> does not output calibrated probabilities directly; not a finished security product.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>11. Technologies Used</h4>
+                <p>Python, Pandas, NumPy, Matplotlib, Scikit-learn (TF-IDF, LinearSVC, LogisticRegression, MultinomialNB), Jupyter Notebook.</p>
+                <h4 style="margin-top: 1rem;">13. Repository File Links</h4>
+                <div class="file-links-row">
+                  <a href="../Task04_spam_message_detector/README.md" class="file-link-pill">README.md</a>
+                  <a href="../Task04_spam_message_detector/notebook/spam_detection.ipynb" class="file-link-pill">spam_detection.ipynb</a>
+                  <a href="../Task04_spam_message_detector/data/scam_messages.csv" class="file-link-pill">scam_messages.csv</a>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>12. How to Run the Project</h4>
+                <div class="code-block">
+                  <div class="code-block-header">
+                    <span class="code-lang">PowerShell</span>
+                    <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+                  </div>
+                  <pre><code>.\.venv\Scripts\Activate.ps1
+jupyter lab</code></pre>
+                </div>
+                <p style="margin-top: 0.65rem;">
+                  Open <code>Task04_spam_message_detector/notebook/spam_detection.ipynb</code> and run all cells.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 05 -->
+        <article id="project-05" class="project-detail-card">
+          <button type="button" class="project-detail-header" aria-expanded="false">
+            <div>
+              <div class="project-detail-title-group">
+                <span class="project-num">Project 05</span>
+                <h3>Student Placement Prediction</h3>
+              </div>
+              <div class="project-detail-subtitle">Task05_placement_predictor · Binary Classification</div>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+
+          <div class="project-detail-body">
+            <div class="detail-grid">
+              <div class="detail-block">
+                <h4>1. Project Overview</h4>
+                <p>
+                  A binary classification project that studies student academic and experience records to predict the <code>placed</code> outcome (<code>Yes</code> or <code>No</code>).
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>2. Problem Statement</h4>
+                <p>
+                  Understanding which academic and preparation factors align with placement outcomes in a dataset requires careful handling of missing scores, exclusion of non-predictive or sensitive personal attributes, and calibrated probability evaluation.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>3. Objective</h4>
+                <p>
+                  Explore placement rates across student features, build a clean preprocessing pipeline, compare linear and ensemble classifiers with 5-fold stratified cross-validation using ROC-AUC, and interpret the selected model.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>4. Dataset Description</h4>
+                <p>
+                  File: <code>Task05_placement_predictor/data/placement_profiles.csv</code> (<strong>1,500 rows</strong>, <strong>9 columns</strong>, 0 duplicate rows/IDs).
+                </p>
+                <p>
+                  Columns: <code>student_id</code>, <code>branch</code>, <code>cgpa</code>, <code>internships</code>, <code>projects</code>, <code>communication_score</code> (49 missing values, 3.27%), <code>backlogs</code>, <code>hostel_resident</code>, and target <code>placed</code> (921 Yes / 61.4%, 579 No / 38.6%).
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>5. Data Preprocessing</h4>
+                <ul>
+                  <li>Removed <code>student_id</code> (identifier only).</li>
+                  <li>Excluded <code>hostel_resident</code> from the final model because it is personal background information and showed similar placement rates in this file.</li>
+                  <li>Stratified 80% train / 20% test split (300 test records).</li>
+                  <li><code>ColumnTransformer</code> pipeline: imputation (<code>SimpleImputer</code>) + <code>StandardScaler</code> for numeric features, and <code>OneHotEncoder</code> for <code>branch</code>.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>6. Exploratory Data Analysis</h4>
+                <p>
+                  Analysed placement rates by CGPA, number of internships, projects, backlogs, engineering branch, and hostel residency status.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>7. Algorithms &amp; Techniques</h4>
+                <ul>
+                  <li>Majority-class baseline (<code>DummyClassifier</code>)</li>
+                  <li><code>LogisticRegression</code></li>
+                  <li><code>RandomForestClassifier</code></li>
+                  <li><code>ExtraTreesClassifier</code></li>
+                  <li><code>GradientBoostingClassifier</code></li>
+                  <li>5-fold <code>StratifiedKFold</code> cross-validation (ROC-AUC), Brier score for probability calibration, and permutation importance.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>8. Model Evaluation &amp; Results</h4>
+                <p><strong>Selected model:</strong> Logistic Regression (selected by mean 5-fold CV ROC-AUC).</p>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr><th>Metric</th><th>Result</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>Mean 5-fold CV ROC-AUC</td><td>0.895</td></tr>
+                      <tr><td>Held-out test accuracy (300 rows)</td><td>81.3%</td></tr>
+                      <tr><td>Held-out test precision</td><td>83.7%</td></tr>
+                      <tr><td>Held-out test recall</td><td>86.4%</td></tr>
+                      <tr><td>Held-out test F1-score</td><td>85.0%</td></tr>
+                      <tr><td>Held-out test ROC-AUC</td><td>0.896</td></tr>
+                      <tr><td>Brier score</td><td>0.126</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>9. Key Findings</h4>
+                <p>
+                  Logistic Regression beat the majority baseline (61.3% accuracy, 0.500 ROC-AUC) with 0.896 test ROC-AUC and 81.3% accuracy. Permutation importance identified CGPA, communication score, and internships as the strongest signals for this model on this split.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>10. Limitations</h4>
+                <ul>
+                  <li>Data source and collection method are undocumented; do not treat as verified records from a real college.</li>
+                  <li>Small sample (1,500 rows) lacking interview performance, technical skills, job market conditions, company type, salary, or role.</li>
+                  <li>Scores reflect one random split; probabilities are estimates, not guarantees, and must not be used to reject students.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>11. Technologies Used</h4>
+                <p>Python, Pandas, NumPy, Matplotlib, Scikit-learn, Jupyter Notebook.</p>
+                <h4 style="margin-top: 1rem;">13. Repository File Links</h4>
+                <div class="file-links-row">
+                  <a href="../Task05_placement_predictor/README.md" class="file-link-pill">README.md</a>
+                  <a href="../Task05_placement_predictor/notebook/placement_prediction_analysis.ipynb" class="file-link-pill">placement_prediction_analysis.ipynb</a>
+                  <a href="../Task05_placement_predictor/data/placement_profiles.csv" class="file-link-pill">placement_profiles.csv</a>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>12. How to Run the Project</h4>
+                <div class="code-block">
+                  <div class="code-block-header">
+                    <span class="code-lang">PowerShell</span>
+                    <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+                  </div>
+                  <pre><code>.\.venv\Scripts\Activate.ps1
+jupyter lab</code></pre>
+                </div>
+                <p style="margin-top: 0.65rem;">
+                  Open <code>Task05_placement_predictor/notebook/placement_prediction_analysis.ipynb</code> and run all cells.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 06 -->
+        <article id="project-06" class="project-detail-card">
+          <button type="button" class="project-detail-header" aria-expanded="false">
+            <div>
+              <div class="project-detail-title-group">
+                <span class="project-num">Project 06</span>
+                <h3>IPL Insights Chatbot</h3>
+              </div>
+              <div class="project-detail-subtitle">Task06_chat_with_ipl_data · Google Gemini API + Streamlit</div>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+
+          <div class="project-detail-body">
+            <div class="notice-box">
+              <strong>Documentation Scope Note:</strong> Project 6 is documented here from its existing source files (<code>app.py</code>, <code>ipl_chat.py</code>, <code>notebook/Bonus_Starter.ipynb</code>, <code>tests/test_ipl_chat.py</code>, and <code>README.md</code>). Live Gemini API calls were not executed or independently verified during this documentation build; the project's unit tests use a mock <code>FakeClient</code>.
+            </div>
+
+            <div class="detail-grid">
+              <div class="detail-block">
+                <h4>1. Project Overview</h4>
+                <p>
+                  A Streamlit chat application powered by the Google Gemini API (<code>google-genai</code>). Users type natural-language questions about IPL matches, and Gemini reads the uploaded CSV file to respond in plain English.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>2. Problem Statement</h4>
+                <p>
+                  Non-technical users cannot easily write Python or Pandas queries to explore a match CSV. A conversational interface lets users ask questions in plain English without writing code.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>3. Objective</h4>
+                <p>
+                  Provide a simple, clean Streamlit web UI that uploads the IPL dataset once per session via the Gemini Files API, keeps recent chat context for follow-up questions, and handles common API errors gracefully.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>4. Dataset Description</h4>
+                <p>
+                  File: <code>Task06_chat_with_ipl_data/data/ipl_matches.csv</code> (<strong>1,243 match records</strong>, <strong>20 columns</strong>, seasons 2008–2026). Uses the same IPL match schema as Project 01.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>5. Gemini API Integration &amp; Dataset Upload</h4>
+                <ul>
+                  <li><code>IPLChatbot</code> in <code>ipl_chat.py</code> uses <code>google.genai.Client(api_key=...)</code>.</li>
+                  <li><code>prepare_dataset()</code> uploads <code>ipl_matches.csv</code> via <code>client.files.upload(..., config={"mime_type": "text/csv", "display_name": "IPL Match Dataset"})</code>.</li>
+                  <li>The uploaded file reference is cached in memory and reused across questions in the session, refreshing after 45 hours (Google's Files API stores uploads temporarily for 48 hours).</li>
+                  <li>Configured default model in code and <code>.env.example</code>: <code>gemini-3.8-flash</code> (configurable via <code>GEMINI_MODEL</code>).</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>6. Natural-Language Question Handling</h4>
+                <ul>
+                  <li><code>build_prompt()</code> combines source-grounding instructions, the last 10 chat messages from history, and the user's current question.</li>
+                  <li>Calls <code>client.models.generate_content(model=self.model, contents=[prompt, uploaded_dataset], config={"max_output_tokens": 1200})</code>.</li>
+                  <li>Does <strong>not</strong> build a Pandas query planner or execute AI-generated Python code.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>7. Streamlit Interface Design (<code>app.py</code>)</h4>
+                <ul>
+                  <li>Wide layout with custom navy/teal styling, a hero banner, and 3 dataset metric cards (match records, data fields, teams).</li>
+                  <li>Sidebar displays dataset overview metrics, an expandable list of dataset columns, API key detection status chip, configured model name, and a "New conversation" reset button.</li>
+                  <li>Displays 4 clickable sample question buttons when the chat is empty, plus a standard <code>st.chat_input</code> box.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>8. API Configuration &amp; Error Handling</h4>
+                <ul>
+                  <li><strong>API Configuration:</strong> <code>load_project_environment()</code> loads <code>.env</code> from the Project 06 root (or <code>notebook/.env</code> for the earlier layout) via <code>python-dotenv</code>. <code>app.py</code> also checks <code>st.secrets.get("GEMINI_API_KEY")</code>.</li>
+                  <li><strong>Error Handling:</strong> Raises <code>IPLChatError</code> with user-friendly messages from <code>friendly_error_message()</code> for HTTP 503 (unavailable), 429 (quota), 401/403 (auth/permission), 404 (model/file not found), timeouts, and empty Gemini responses.</li>
+                  <li><strong>Automated Tests:</strong> <code>tests/test_ipl_chat.py</code> contains 8 <code>pytest</code> unit tests using a mocked <code>FakeClient</code> (no live API calls).</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>9. Key Implementation Highlights</h4>
+                <p>
+                  Clean separation between UI (<code>app.py</code>) and Gemini logic (<code>ipl_chat.py</code>), session-level file upload reuse, guarded prompt rules instructing Gemini to rely only on the attached CSV, and unit-testable client injection.
+                </p>
+              </div>
+              <div class="detail-block">
+                <h4>10. Limitations</h4>
+                <ul>
+                  <li>Gemini is a language model and can make mistakes on exact row counts, rankings, or aggregations.</li>
+                  <li>The CSV is uploaded to Google's Gemini Files API (temporary 48-hour storage), so this pattern is unsuitable for sensitive/private data without review.</li>
+                  <li>Important statistics should be verified against the original CSV.</li>
+                  <li>Project 06 README notes that live Gemini API calls were not tested in the build environment because no API key is bundled in the repository.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>11. Technologies Used</h4>
+                <p>Python, Google GenAI SDK (<code>google-genai</code>), Gemini Files API, Streamlit, <code>python-dotenv</code>, <code>pytest</code> (unit tests), Python standard library (<code>csv</code>).</p>
+                <h4 style="margin-top: 1rem;">13. Repository File Links</h4>
+                <div class="file-links-row">
+                  <a href="../Task06_chat_with_ipl_data/README.md" class="file-link-pill">README.md</a>
+                  <a href="../Task06_chat_with_ipl_data/app.py" class="file-link-pill">app.py</a>
+                  <a href="../Task06_chat_with_ipl_data/ipl_chat.py" class="file-link-pill">ipl_chat.py</a>
+                  <a href="../Task06_chat_with_ipl_data/notebook/Bonus_Starter.ipynb" class="file-link-pill">Bonus_Starter.ipynb</a>
+                  <a href="../Task06_chat_with_ipl_data/tests/test_ipl_chat.py" class="file-link-pill">test_ipl_chat.py</a>
+                </div>
+              </div>
+              <div class="detail-block">
+                <h4>12. How to Run the Project</h4>
+                <div class="code-block">
+                  <div class="code-block-header">
+                    <span class="code-lang">PowerShell</span>
+                    <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+                  </div>
+                  <pre><code>cd Task06_chat_with_ipl_data
+..\.venv\Scripts\Activate.ps1
+python -m streamlit run app.py</code></pre>
+                </div>
+                <p style="margin-top: 0.65rem;">
+                  Requires a <code>.env</code> file inside <code>Task06_chat_with_ipl_data/</code> with your own <code>GEMINI_API_KEY</code>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Technology Stack -->
+    <section id="tech-stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Technology Stack</span>
+          <h2 class="section-title">Tools Verified in the Repository</h2>
+          <p class="section-subtitle">
+            Every tool listed below is directly referenced in <code>requirements.txt</code>, the project notebooks, or the Project 06 Python modules.
+          </p>
+        </div>
+
+        <div class="tech-grid">
+          <div class="tech-card">
+            <h3>Python (3.10+)</h3>
+            <p>Core programming language across all notebooks, data checks, and the Streamlit application.</p>
+          </div>
+          <div class="tech-card">
+            <h3>Pandas</h3>
+            <p>Used in Projects 01–05 for CSV loading, cleaning, type conversion, missing-value checks, and grouping.</p>
+          </div>
+          <div class="tech-card">
+            <h3>NumPy</h3>
+            <p>Used for numerical arrays, summary calculations, and metric handling in Projects 02–05.</p>
+          </div>
+          <div class="tech-card">
+            <h3>Matplotlib &amp; Seaborn</h3>
+            <p>Used in Projects 01–05 for exploratory charts, distributions, heatmaps, and error plots.</p>
+          </div>
+          <div class="tech-card">
+            <h3>Scikit-learn</h3>
+            <p>Used in Projects 02–05 for pipelines, imputers, scalers, TF-IDF, cross-validation, models, and metrics.</p>
+          </div>
+          <div class="tech-card">
+            <h3>Google Gemini API</h3>
+            <p>Used in Project 06 via <code>google-genai</code> and the Gemini Files API for CSV-grounded Q&amp;A.</p>
+          </div>
+          <div class="tech-card">
+            <h3>Streamlit</h3>
+            <p>Powers the interactive chat interface and sidebar metrics in Project 06 (<code>app.py</code>).</p>
+          </div>
+          <div class="tech-card">
+            <h3>JupyterLab &amp; Git</h3>
+            <p>Jupyter notebooks document Projects 01–06; Git/GitHub and <code>pytest</code> support version control and unit tests.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Repository Structure -->
+    <section id="repo-structure" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Repository Structure</span>
+          <h2 class="section-title">How the Master Repository Is Organised</h2>
+          <p class="section-subtitle">
+            Each project has a self-contained folder with its own data, notebook/code, and README, while shared dependencies and ignore rules sit at the root.
+          </p>
+        </div>
+
+        <div class="structure-grid">
+          <div class="tree-card">
+            <pre><code>AscentLabs_Tasks_Portfolio/
+├── Task01_IPL_stats_explorer/
+│   ├── data/ipl_matches.csv
+│   ├── notebook/ipl_stats_explorer.ipynb
+│   └── README.md
+├── Task02_flower_species_classifier/
+│   ├── data/iris.csv
+│   ├── notebook/iris_species_classification.ipynb
+│   └── README.md
+├── Task03_car_price_predictor/
+│   ├── data/used_cars.csv
+│   ├── notebook/car_price_prediction.ipynb
+│   └── README.md
+├── Task04_spam_message_detector/
+│   ├── data/scam_messages.csv
+│   ├── notebook/spam_detection.ipynb
+│   └── README.md
+├── Task05_placement_predictor/
+│   ├── data/placement_profiles.csv
+│   ├── notebook/placement_prediction_analysis.ipynb
+│   └── README.md
+├── Task06_chat_with_ipl_data/
+│   ├── .streamlit/config.toml
+│   ├── data/ipl_matches.csv
+│   ├── notebook/Bonus_Starter.ipynb
+│   ├── tests/test_ipl_chat.py
+│   ├── app.py
+│   ├── ipl_chat.py
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── requirements.txt
+│   └── README.md
+├── docs/
+│   ├── index.html
+│   ├── styles.css
+│   └── script.js
+├── .gitignore
+├── requirements.txt
+└── README.md</code></pre>
+          </div>
+
+          <div class="explain-list">
+            <div class="explain-item">
+              <h3><code>data/</code></h3>
+              <p>Stores the local CSV dataset for each project so notebooks and scripts run offline without external downloads.</p>
+            </div>
+            <div class="explain-item">
+              <h3><code>notebook/</code></h3>
+              <p>Contains the Jupyter notebook (<code>.ipynb</code>) walking through data checks, visualisations, modelling, and conclusions.</p>
+            </div>
+            <div class="explain-item">
+              <h3><code>README.md</code></h3>
+              <p>The root README summarises all six projects; each project folder also has its own README with dataset notes, results, and limits.</p>
+            </div>
+            <div class="explain-item">
+              <h3><code>requirements.txt</code></h3>
+              <p>Lists the shared Python packages (NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, JupyterLab, Streamlit, <code>google-genai</code>, <code>python-dotenv</code>, <code>pytest</code>).</p>
+            </div>
+            <div class="explain-item">
+              <h3><code>.gitignore</code></h3>
+              <p>Prevents virtual environments (<code>.venv/</code>), cache files, and secret files (<code>.env</code>, <code>.env.*</code>) from being committed to Git.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Installation and Setup Guide -->
+    <section id="setup-guide" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Installation &amp; Setup Guide</span>
+          <h2 class="section-title">Run the Portfolio Locally (Windows PowerShell)</h2>
+          <p class="section-subtitle">
+            Follow these steps in Windows PowerShell to set up Python, run the Jupyter notebooks, and launch the Project 06 Streamlit app.
+          </p>
+        </div>
+
+        <div class="setup-steps">
+          <div class="setup-card">
+            <h3><span class="step-badge">1</span> Clone the Repository</h3>
+            <p>Download the master repository and move into the project directory.</p>
+            <div class="code-block">
+              <div class="code-block-header">
+                <span class="code-lang">PowerShell</span>
+                <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+              </div>
+              <pre><code>git clone https://github.com/Pratham-Mishra225/Ascentlabs_Tasks.git
+cd Ascentlabs_Tasks</code></pre>
+            </div>
+          </div>
+
+          <div class="setup-card">
+            <h3><span class="step-badge">2</span> Create &amp; Activate Virtual Environment</h3>
+            <p>Use Python 3.10 or newer to create and activate <code>.venv</code> on Windows.</p>
+            <div class="code-block">
+              <div class="code-block-header">
+                <span class="code-lang">PowerShell</span>
+                <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+              </div>
+              <pre><code>python -m venv .venv
+.\.venv\Scripts\Activate.ps1</code></pre>
+            </div>
+          </div>
+
+          <div class="setup-card">
+            <h3><span class="step-badge">3</span> Install Shared Dependencies</h3>
+            <p>Upgrade pip and install all required libraries from the root <code>requirements.txt</code>.</p>
+            <div class="code-block">
+              <div class="code-block-header">
+                <span class="code-lang">PowerShell</span>
+                <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+              </div>
+              <pre><code>python -m pip install --upgrade pip
+python -m pip install -r requirements.txt</code></pre>
+            </div>
+          </div>
+
+          <div class="setup-card">
+            <h3><span class="step-badge">4</span> Run Individual Notebooks (Projects 01–05)</h3>
+            <p>Start JupyterLab from the repository root, open any project notebook, and run all cells top to bottom.</p>
+            <div class="code-block">
+              <div class="code-block-header">
+                <span class="code-lang">PowerShell</span>
+                <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+              </div>
+              <pre><code>jupyter lab</code></pre>
+            </div>
+          </div>
+
+          <div class="setup-card setup-card-full">
+            <h3><span class="step-badge">5</span> Configure Gemini API Key &amp; Launch Chatbot (Project 06)</h3>
+            <p>
+              Copy <code>.env.example</code> to <code>.env</code> inside <code>Task06_chat_with_ipl_data/</code>, add your own key from Google AI Studio (never commit <code>.env</code>), and start Streamlit.
+            </p>
+            <div class="code-block">
+              <div class="code-block-header">
+                <span class="code-lang">PowerShell</span>
+                <button type="button" class="copy-btn"><span class="copy-label">Copy</span></button>
+              </div>
+              <pre><code>cd Task06_chat_with_ipl_data
+Copy-Item .env.example .env
+# Edit .env and set GEMINI_API_KEY=your_actual_api_key
+python -m streamlit run app.py</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Project Results and Learnings -->
+    <section id="results-learnings" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Results &amp; Learnings</span>
+          <h2 class="section-title">What Was Built and Learned</h2>
+          <p class="section-subtitle">
+            A summary of the problem types, algorithms, analysis habits, and engineering lessons practised across the six projects.
+          </p>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="info-panel">
+            <h3>Problem Types &amp; Algorithms Practised</h3>
+            <ul>
+              <li><strong>Exploratory Data Analysis (Project 01):</strong> Data type conversion, IQR outlier checks, missing-value handling, and multi-season grouping.</li>
+              <li><strong>Multiclass Classification (Project 02):</strong> Logistic Regression and K-Nearest Neighbors with <code>StandardScaler</code> inside pipelines.</li>
+              <li><strong>Regression (Project 03):</strong> Linear Regression vs. Random Forest Regressor with median/mode imputation and one-hot encoding.</li>
+              <li><strong>NLP Text Classification (Project 04):</strong> TF-IDF word &amp; bigram vectorisation with Multinomial Naive Bayes, Logistic Regression, and Linear SVC.</li>
+              <li><strong>Binary Classification (Project 05):</strong> Logistic Regression, Random Forest, Extra Trees, and Gradient Boosting evaluated with ROC-AUC and Brier score.</li>
+              <li><strong>Generative AI App (Project 06):</strong> Gemini Files API upload, prompt grounding, chat history management, and Streamlit UI design.</li>
+            </ul>
+          </div>
+
+          <div class="info-panel">
+            <h3>Key Technical Learnings</h3>
+            <ul>
+              <li><strong>Preventing Data Leakage:</strong> Keeping scalers, imputers, encoders, and TF-IDF vectorisers inside scikit-learn <code>Pipeline</code> objects ensures test/validation folds never leak into training.</li>
+              <li><strong>Choosing Meaningful Metrics:</strong> Accuracy alone is misleading on imbalanced data (such as 82.77% safe messages in Project 04), making F1-score, precision/recall, MAE, and ROC-AUC essential.</li>
+              <li><strong>Model Comparison &amp; Baselines:</strong> Comparing every model against a simple dummy baseline (majority class or median) verifies that the model actually learns useful patterns.</li>
+              <li><strong>Honest Error &amp; Feature Analysis:</strong> Inspecting confusion matrices, wrong predictions, and permutation importance shows where models struggle and which features matter.</li>
+              <li><strong>Clean App Architecture:</strong> Separating Gemini API calls (<code>ipl_chat.py</code>) from UI code (<code>app.py</code>) makes unit testing with mock clients straightforward.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Limitations and Future Improvements -->
+    <section id="limitations" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Honest Scope &amp; Next Steps</span>
+          <h2 class="section-title">Limitations &amp; Future Improvements</h2>
+          <p class="section-subtitle">
+            These are beginner-to-intermediate academic portfolio projects, not production services. Below are the known gaps and practical next steps for each project.
+          </p>
+        </div>
+
+        <div class="limits-grid">
+          <div class="limit-card">
+            <h3>Project 01 — IPL Stats Explorer</h3>
+            <p><strong>Limitation:</strong> Undocumented CSV source, combined franchise names across eras, and descriptive findings only.</p>
+            <p style="margin-bottom: 0;"><strong>Next step:</strong> Document franchise name mappings separately and compare pre- and post-rename eras.</p>
+          </div>
+          <div class="limit-card">
+            <h3>Project 02 — Iris Species Classification</h3>
+            <p><strong>Limitation:</strong> Small teaching dataset with only 30 test rows, so single mistakes shift accuracy noticeably.</p>
+            <p style="margin-bottom: 0;"><strong>Next step:</strong> Evaluate with repeated stratified cross-validation to measure score stability across splits.</p>
+          </div>
+          <div class="limit-card">
+            <h3>Project 03 — Used Car Price Prediction</h3>
+            <p><strong>Limitation:</strong> Missing car condition, accident history, service records, and city; random split does not test future market shifts.</p>
+            <p style="margin-bottom: 0;"><strong>Next step:</strong> Add time-based validation by listing year and test hyperparameter tuning for Random Forest.</p>
+          </div>
+          <div class="limit-card">
+            <h3>Project 04 — Spam &amp; Scam Message Detection</h3>
+            <p><strong>Limitation:</strong> Undocumented labelling rules, text-only input without URL/sender checks, and no probability calibration in Linear SVC.</p>
+            <p style="margin-bottom: 0;"><strong>Next step:</strong> Group near-duplicate templates before splitting and calibrate decision scores with <code>CalibratedClassifierCV</code>.</p>
+          </div>
+          <div class="limit-card">
+            <h3>Project 05 — Student Placement Prediction</h3>
+            <p><strong>Limitation:</strong> 1,500 rows with undocumented origin; lacks interview, technical skill, and job market features; not for real selection decisions.</p>
+            <p style="margin-bottom: 0;"><strong>Next step:</strong> Validate on multi-year cohort splits and check fairness metrics across student branches.</p>
+          </div>
+          <div class="limit-card">
+            <h3>Project 06 — IPL Insights Chatbot</h3>
+            <p><strong>Limitation:</strong> Language models can miscount rows or rankings; CSV is uploaded temporarily to Google's API; live API calls were not tested in this build.</p>
+            <p style="margin-bottom: 0;"><strong>Next step:</strong> Run end-to-end live API verification with a valid key and add optional deterministic Pandas checks for exact counts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Ascent Labs — Data Science &amp; Machine Learning Portfolio</strong><br>
+        <span>Documented directly from repository notebooks, datasets, and source files.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#top">Top</a>
+        <a href="#projects-overview">Overview</a>
+        <a href="#project-details">Projects</a>
+        <a href="#setup-guide">Setup</a>
+        <a href="https://github.com/Pratham-Mishra225/Ascentlabs_Tasks" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
